@@ -1,0 +1,109 @@
+                *FUNDAMENTAL SOFTWARE TESTING:*
+
+
+
+      ->   Importance of testing;
+
+               * Functional testing
+
+               * Performance testing
+
+               * Manual testing
+
+               * security testing
+
+
+                      * Ensure product quality
+
+                      * Detecting Defects
+
+                      * Requirements verify.
+
+
+
+
+
+     ->   DIFFERENT BETWEEN QA & QC;
+
+
+
+               * QUALITY ACCURANCE (QA);
+
+                  * QA is a process-oriented activity that ensures quality in the processes used to create a product.
+
+                  * Focuses on preventing defects during the development process.
+
+                  * To improve the process of development and testing.
+
+
+
+
+              *QUALITY CONTROL (QC);
+
+                    * QC is a product-oriented activity that ensures the final product meets the required quality standards.
+
+                    * Focuses on identifying defects in the finished product.
+
+                    * verify the outcome of the process (the final product).
+
+
+
+
+
+     ->   Software Defect;
+           * Errors, defects, bug.
+           * Test case Fail.
+           * Coding Error.
+           * Testing Error.
+           * Environmental issues.
+           * Human Error.
+
+
+
+    ->   TEMPLATE FOR TEST CASE;
+
+                  * Test Case ID	 
+                  * Test Case Name	
+                  * Module	 
+                  * Test Priority	 
+                  * Preconditions	
+                  * Test Steps	
+                  * Test Data	 
+                  * Expected Result.
+
+
+
+       ->   EXPLAIN STLC; ( SOFTWARE TESTING LIFE CYCLE );**
+
+   1. Requirement Analysis;
+		    	* Understand what needs to be tested.
+		    	* Involves reading documents and discussing with stakeholders.
+		    	* Output: Requirement Traceability Matrix (RTM).
+
+     2. Test Planning;
+		      * Plan the testing activities, resources, timelines, and tools.
+          * Output: Test Plan document
+
+	  3.Test Case Development;
+ 	       * Write detailed test cases and prepare test data.
+ 	       * Output: Test cases and test data
+
+	  4.Test Environment Setup;
+		  * Set up the hardware/software needed for testing.
+ 	  	* Output: Ready test environment
+
+	  5. Requirement Analysis;
+   		* Understand what needs to be tested.
+	  	* Involves reading documents and discussing with stakeholders.
+		  * Output: Requirement Traceability Matrix (RTM)
+
+	  6. Defect Reporting & Retesting;
+	    	* Log any bugs found, assign them for fixing, and retest.
+
+     7. Test Closure;
+	      	* Prepare test summary reports, ensure all planned tests are done, and learn from the project.
+
+
+
+
+
